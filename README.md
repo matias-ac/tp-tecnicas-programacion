@@ -46,4 +46,13 @@ flowchart TD
     siEntonces -->|NO| D[OTRA COSA]
 ```
 
-****
+**Para la estructura selectiva *SI MULTIPLE* se utiliza el símbolo:**
+```mermaid
+flowchart TD
+    siMultiple{{SELECTOR}}
+    siMultiple --> caso_1[Caso 1]
+    siMultiple --> caso_2[Caso 2]
+    siMultiple --> caso_3[Caso 3]
+    siMultiple --> caso_4[Caso 4]
+
+```
