@@ -13,9 +13,10 @@
 
 ## Mermaid
 
-Como herramienta para la construcción de los diagramas vamos a utilizar [Mermaid](https://mermaid.js.org/syntax/flowchart.html).
+Como herramienta para la construcción de los ***diagramas de flujo*** se utiliza [Mermaid](https://mermaid.js.org/syntax/flowchart.html).
 
 [Cheat sheet](https://jojozhuang.github.io/tutorial/mermaid-cheat-sheet/)
+
 
 #### Direcciones posibles para las flechas:
 
@@ -30,7 +31,7 @@ Como herramienta para la construcción de los diagramas vamos a utilizar [Mermai
 - **TD** - igual que **TB**
 
 
-## Símbolos utilizados en los Diagramas de Flujo
+### Símbolos utilizados en los Diagramas de Flujo
 
 Para asignar una expresión o valor a una variable, se utiliza un ***BLOQUE DE ASIGNACIÓN***:
 
@@ -150,13 +151,13 @@ flowchart TD
 
 ## Python
 
-Según la guía de estilo de Python, los nombres de variables (y de funciones) deben escribirse en minúscula, con las palabras separadas por un guión bajo para mejorar la legibilidad. Es decir, la recomendación es usar Snake Case.
+Según la guía de estilo de Python, los nombres de variables (y de funciones) deben escribirse en minúscula, con las palabras separadas por un guión bajo para mejorar la legibilidad. Es decir, la recomendación es usar `snake_case`.
 
 `nombre_variable`
 
 https://peps.python.org/pep-0008/#function-and-variable-names
 
-Para las constantes recomienda MAYÚSCULA separadas por un guión bajo.
+Los nombres de constantes deben escribirse en MAYÚSCULA separadas por un guión bajo.
 
 `NOMBRE_CONSTANTE`
 
