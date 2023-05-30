@@ -5,9 +5,9 @@ Escribir un algoritmo que permita al usuario ingresar 2 números y luego le indi
 ### Pseudocódigo
 
 - **inicio**
-    - ***hacer*** numero_1, numero_2 <-- enteros
+    - ***inicializar*** numero_1, numero_2 <-- enteros
     - ***escribir*** 'Ingrese dos números enteros'
-    - ***leer*** numero_1, numero_2
+    - ***guardar datos en variables*** numero_1, numero_2
     - ***hacer*** resultado_suma <-- numero_1 + numero_2
     - ***escribir*** resultado_suma
 - **fin**
@@ -17,10 +17,10 @@ Escribir un algoritmo que permita al usuario ingresar 2 números y luego le indi
 
 ```mermaid
 flowchart TD
-    inicio([inicio]) --> inicializarVariables[numero_1, numero_2 <-- enteros]
-    inicializarVariables --> escribir[\'Ingrese dos números enteros'/]
-    escribir --> leer[/numero_1, numero_2/]
-    leer --> resultado[resultado_suma <-- numero_1 + numero_2]
-    resultado --> escribirResultado[\resultado_suma/]
-    escribirResultado --> fin([fin])
+    inicio([inicio_diagrama]) --> inicializar[numero_1, numero_2 <-- enteros]
+    inicializar --> escribirMsje[\'Ingrese dos números enteros'/]
+    escribirMsje --> guardarDatosEnVariables[/numero_1, numero_2/]
+    guardarDatosEnVariables --> hacerResultado[resultado_suma <-- numero_1 + numero_2]
+    hacerResultado --> escribirResultado[\resultado_suma/]
+    escribirResultado --> fin([fin_diagrama])
 ```
