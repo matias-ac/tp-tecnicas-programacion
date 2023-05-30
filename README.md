@@ -148,6 +148,18 @@ flowchart TD
 
 ---
 
+## Python
+
+Según la guía de estilo de Python, los nombres de variables (y de funciones) deben escribirse en minúscula, con las palabras separadas por un guión bajo para mejorar la legibilidad. Es decir, la recomendación es usar Snake Case.
+
+`nombre_variable`
+
+https://peps.python.org/pep-0008/#function-and-variable-names
+
+Para las constantes recomienda MAYÚSCULA separadas por un guión bajo.
+
+`NOMBRE_CONSTANTE`
+
 ## Consignas particulares para el desarrollo del TP
 
 **Modalidad del trabajo:** grupal hasta 3 integrantes.
