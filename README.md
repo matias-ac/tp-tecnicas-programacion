@@ -11,9 +11,37 @@
 - **Cami**: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47
 
 
-## Símbolos
+## Mermaid
 
-**Para el *INICIO* y *FIN* del diagrama de flujo se utiliza el símbolo:**
+Como herramienta para la construcción de los diagramas vamos a utilizar [Mermaid](https://mermaid.js.org/syntax/flowchart.html).
+
+[Cheat sheet](https://jojozhuang.github.io/tutorial/mermaid-cheat-sheet/)
+
+#### Direcciones posibles para las flechas:
+
+- **TB** - top bottom
+
+- **BT** - bottom top
+
+- **RL** - right left
+
+- **LR** - left right
+
+- **TD** - igual que **TB**
+
+
+## Símbolos utilizados en los Diagramas de Flujo
+
+Para asignar una expresión o valor a una variable, se utiliza un ***BLOQUE DE ASIGNACIÓN***:
+
+```
+Variable <-- expresión o valor
+```
+
+---
+
+Símbolo para ***INICIO*** y ***FIN*** del diagrama:
+
 ```mermaid
 flowchart TD
     inicio([INICIO]) --> fin([FIN])
@@ -21,42 +49,62 @@ flowchart TD
 
 ---
 
-**Para *LECTURA* se utiliza el símbolo:**
+Símbolo para expresar ***LECTURA***:
+
+- Utilizado para introducir los datos de entrada:
+
 ```mermaid
 flowchart LR
-    lectura[/LECTURA/]
+    lectura[/"`
+        guardar datos en variables
+    `"/]
 ```
 
 ---
 
-**Para realizar un *PROCESO* se utiliza el símbolo:**
+Símbolo para representar un ***PROCESO*** o ***HACER***:
+
+- En su interior se expresan asignaciones, operaciones aritméticas, cambios de valor de celdas en memoria, etc.
+
 ```mermaid
 flowchart LR
-    proceso[PROCESO]
+    proceso["`
+        inicializar variables,
+        constantes,
+        hacer un proceso
+    `"]
 ```
 
 ---
 
-**Para *ESCRITURA* se utiliza el símbolo:**
+Símbolo para expresar ***ESCRITURA***:
+
+- Utilizado para representar la impresión de un resultado.
+
 ```mermaid
 flowchart LR
-    escritura[\ESCRITURA/]
+    escritura[\"`
+        instrucciones al usuario,
+        ingresar datos,
+        mostrar resultado
+    `"/]
 ```
 
 ---
 
-**Para asignar una expresión o valor a una variable, se utiliza un *BLOQUE DE ASIGNACIÓN*:**
+Símbolo para la estructura selectiva ***SI ENTONCES***:
 
-```
-variable <--expresión o valor
-```
+- Utilizado para representar una decisión. En su interior se almacena una condición,
+y dependiendo del resultado de la evaluación de la misma se sigue por una de las ramas o caminos alternativos.
+- también utilizado como símbolo en las estructuras repetitivas ***REPETIR*** 
+y ***MIENTRAS***.
 
----
-
-**Para la estructura selectiva *SI ENTONCES* se utiliza el símbolo:**
 ```mermaid
 flowchart TD
-    siEntonces{CONDICION}
+    siEntonces{"`
+        evalúa la
+        condición
+    `"}
     siEntonces -->|SI| C[UNA COSA]
     siEntonces -->|NO| D[OTRA COSA]
 ```
@@ -64,6 +112,12 @@ flowchart TD
 ---
 
 **Para la estructura selectiva *SI MULTIPLE* se utiliza el símbolo:**
+Símbolo para la estructura selectiva ***SI MULTIPLE***:
+
+- Utilizado para representar una decisión múltiple. En su interior se almacena un 
+selector, y dependiendo del valor de dicho selector se sigue por una de las ramas
+o caminos alternativos.
+
 ```mermaid
 flowchart TD
     siMultiple{{SELECTOR}}
@@ -72,6 +126,24 @@ flowchart TD
     siMultiple --> caso_3[Caso 3]
     siMultiple --> caso_4[Caso 4]
 
+```
+
+---
+
+Símbolo para expresar conexión dentro de una misma página:
+
+```mermaid
+flowchart TD
+    circulo(((A)))
+```
+
+---
+
+Símbolo para expresar conexión entre páginas diferentes:
+
+```mermaid
+flowchart TD
+    simboloRaro[/A\]
 ```
 
 ---
