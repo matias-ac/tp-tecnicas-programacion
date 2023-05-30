@@ -1,4 +1,8 @@
-# Ejercicios:
+# TÉCNICAS DE PROGRAMACIÓN
+# Trabajo Práctico
+
+
+## Ejercicios:
 
 **Mati**: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45
 
@@ -6,7 +10,8 @@
 
 **Cami**: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47
 
-# Símbolos
+
+## Símbolos
 
 **Para el *INICIO* y *FIN* del diagrama de flujo se utiliza el símbolo:**
 ```mermaid
@@ -56,3 +61,35 @@ flowchart TD
     siMultiple --> caso_4[Caso 4]
 
 ```
+
+---
+
+## Consignas particulares para el desarrollo del TP
+
+**Modalidad del trabajo:** grupal hasta 3 integrantes.
+
+**Fecha de entrega:** 19 de Junio de 2023
+
+**Condición de aprobación:** presentar resuelto el 80% de los ejercicios.
+
+**Forma de presentación de los ejercicios:**
+
+- Los ejercicios deben presentarse resueltos con el correspondiente ***diagrama de flujo* (DF)** (respetando las reglas de
+creación de los mismos), ***pseudocódigo* (PS)** o ***código en Python* (PY)** según se especifique en la consigna del mismo.
+
+- Los diagramas de flujo pueden realizarse con:
+    - Las herramientas vistas en clase
+    - Cualquier editor que permita generar el gráfico para volcarlo al documento
+    - De forma manual subido como imagen
+- El pseudocódigo debe estar escrito en el documento
+- El código de Python puede ser presentado en una imagen (no es de carácter obligatorio)
+
+**Aspectos formales de presentación del trabajo:**
+
+- El trabajo deberá estar encabezado por los siguientes datos:
+    - Apellidos y nombres
+    - Correcto electrónico
+    - Se deberá enviar al siguiente correcto antes de las 00 hs del día 20 de junio de 2023: pabloaperez@bue.edu.ar
+    - Trabajo entregado fuera de termino estará sujeto a aprobación del mismo
+
+**Formato final de entrega:** PDF
