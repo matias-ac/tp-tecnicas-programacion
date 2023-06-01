@@ -4,13 +4,13 @@ Escribir un algoritmo que permita al usuario ingresar dos números (el 1er numer
 
 ### Pseudocódigo
 
--**inicio**
+- **inicio**
     - ***inicializar*** radicando,indice <-- enteros
     - ***escribir*** 'Ingrese un radicando y un indice'
     - ***guardar datos en variables*** radicando,indice
     - ***hacer***  resultado_raiz <-- radicando ** (1/indice)
     - ***escribir*** resultado_raiz
--**fin**
+- **fin**
 
 
 ### Diagrama de Flujo
@@ -18,9 +18,10 @@ Escribir un algoritmo que permita al usuario ingresar dos números (el 1er numer
 ```mermaid
 flowchart TD
     inicio([inicio_diagrama]) --> inicializar[radicando, indice <-- enteros]
-    inicializar --> escribirMsje[\'Ingrese un radicando y un indice'/]
-    escribirMsje --> guardarDatosEnVariables[/radicando, indice/]
+    inicializar --> escribir[\'Ingrese un radicando y un indice'/]
+    escribir --> guardarDatosEnVariables[/radicando, indice/]
     guardarDatosEnVariables --> hacerResultado[resultado_raiz <-- radicando ** 1/indice]
     hacerResultado --> escribirResultado[\resultado_raiz/]
     escribirResultado --> fin([fin_diagrama])
 ```
+
