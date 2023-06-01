@@ -186,7 +186,7 @@ creación de los mismos), ***pseudocódigo* (PS)** o ***código en Python* (PY)*
 - El trabajo deberá estar encabezado por los siguientes datos:
     - Apellidos y nombres
     - Correcto electrónico
-    - Se deberá enviar al siguiente correcto antes de las 00 hs del día 20 de junio de 2023: pabloaperez@bue.edu.ar
+    - Se deberá enviar al siguiente correo antes de las 00 hs del día 20 de junio de 2023: pabloaperez@bue.edu.ar
     - Trabajo entregado fuera de termino estará sujeto a aprobación del mismo
 
 **Formato final de entrega:** PDF
@@ -217,7 +217,7 @@ indice). **DF - PS**
 
 ***11.*** Se requiere un algoritmo que sume el valor de 5 productos ingresados por un cajero. Una vez calculado el total, se descuente el porcentaje que el cajero ingrese, es decir, se deberá leer el porcentaje de descuento. **DF - PS**
 
-***12.*** Se requiere un algoritmo que permita ingresar el precio de 4 productos y luego permita ingresar la cantidad de productos que se vendieron de cada tipo. Finalmente, deberá informar le monto total de la compra. **DF - PS**
+***12.*** Se requiere un algoritmo que permita ingresar el precio de 4 productos y luego permita ingresar la cantidad de productos que se vendieron de cada tipo. Finalmente, deberá informar el monto total de la compra. **DF - PS**
 
 ***13.*** Se requiere un algoritmo que calcule el monto a abonar por el servicio de luz eléctrica. Para ello, se deberá ingresar el valor anterior del medidor y el valor actual seguidamente se deberá calcular el total de la factura mensual, considerando que cada Kw cuesta $125.60. **DF - PS - PY**
 
