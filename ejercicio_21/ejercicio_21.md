@@ -10,28 +10,79 @@ es menor no posee descuento.
 
 ### Pseudocódigo
 
-ingresar monto_compra
-si monto_compra > 5000
-  si tipo_pago == efectivo
-  aplicar 15% de descuento
-
-
-<!-- - **inicio**
-    - ***inicializar*** numero <-- entero
-    - ***escribir*** 'Ingrese un número'
-    - ***guardar datos en variables*** numero
-    - ***evaluar condición*** numero mod 2 = 0
+- **INICIO**
+    - ***INICIALIZAR*** monto_compra <-- float
+    - ***INICIALIZAR*** tarjeta <-- entero
+    - ***escribir*** 'Ingrese monto de la compra'
+    - ***guardar*** monto_compra
+    - ***evaluar primera condición*** monto_compra <= 2000
       - ***si es verdad*** 
-        - ***escribir*** 'Es par'
+        - ***escribir*** 'Deberá pagar: $', monto_compra
       - ***si no***
-        - ***escribir*** 'No es par'
-- **fin** -->
+        - ***evaluar segunda condición*** monto_compra <= 5000
+          - ***si es verdad***
+            - ***hacer*** monto_compra <-- monto_compra * 0.9
+            - ***escribir*** 'Deberá pagar: $', monto_compra
+          - ***si no***
+            - ***escribir*** 'Ingrese 1 si paga con tarjeta'
+            - ***guardar*** tarjeta
+            - ***evaluar tercera condición*** tarjeta = 1
+              - ***si es verdad***
+                - ***hacer*** monto_compra <-- monto_compra * 0.9
+                - ***escribir*** 'Deberá pagar: $', monto_compra
+              - ***si no***
+                - ***hacer*** monto_compra <-- monto_compra * 0.85
+                - ***escribir*** 'Deberá pagar: $', monto_compra
+- **fin**
 
 
 ### Diagrama de Flujo
 
 ```mermaid
 flowchart TD
-    inicio([inicio_diagrama]) --> 
+    inicio([inicio_diagrama]) -->
+    inicializarMonto[monto_compra <-- float] -->
+    inicializarTarjeta[tarjeta <-- entero] -->
+    escribir[\"
+      'Ingrese monto de la compra'
+    "/] -->
+    guardarEnVariable[/"
+      monto_compra
+    "/] -->
+    primeraCondicion{"
+      monto_compra <= 2000
+    "}
+      primeraCondicion -->
+      |SI| mensaje1[\'Deberá pagar: $', monto_compra/]
+          --> fin([fin_diagrama])
+      primeraCondicion -->
+      |NO| segundaCondicion{"
+             monto_compra <= 5000
+           "}
+             segundaCondicion -->
+             |SI| descuento1["
+                    monto_compra <-- monto_compra * 0.9
+                  "] --> 
+                  mensaje2[\'Deberá pagar: $', monto_compra/] -->
+                  fin([fin_diagrama])
+             segundaCondicion -->
+             |NO| escribir2[\"
+                    'Ingrese 1 si paga con tarjeta'
+                  "/] -->
+                  guardarEnTarjeta[/tarjeta/] -->
+                  terceraCondicion{"
+                    tarjeta = 1
+                  "}
+                    terceraCondicion -->
+                    |SI| descuento2["
+                           monto_compra <-- monto_compra * 0.9
+                         "] -->
+                         mensaje3[\'Deberá pagar: $', monto_compra/] -->
+                         fin([fin_diagrama])
+                    terceraCondicion -->
+                    |NO| descuento3["
+                           monto_compra <-- monto_compra * 0.85
+                         "] -->
+                         mensaje4[\'Deberá pagar: $', monto_compra/] -->
     fin([fin_diagrama])
 ```
