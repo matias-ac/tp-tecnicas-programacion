@@ -10,15 +10,15 @@ es menor no posee descuento.
 
 monto_compra = float(input('Monto compra: $ '))
 if monto_compra <= 2000:
-    print('Deberá pagar: $', monto_compra)
+    print('Monto a pagar: $', monto_compra)
 elif monto_compra <= 5000:
     monto_compra = monto_compra * 0.9
-    print('Deberá pagar: $', monto_compra)
+    print('Monto a pagar: $', monto_compra)
 else:
-    pago_tarjeta = int(input('Ingrese 1 si paga con tarjeta '))
+    pago_tarjeta = int(input('Ingresar 1 si el pago es con tarjeta '))
     if pago_tarjeta == 1:
         monto_compra = monto_compra * 0.9
-        print('Deberá pagar: $', monto_compra)
+        print('Monto a pagar: $', monto_compra)
     else:
         monto_compra = monto_compra * 0.85
-        print('Deberá pagar: $', monto_compra)
+        print('Monto a pagar: $', monto_compra)
