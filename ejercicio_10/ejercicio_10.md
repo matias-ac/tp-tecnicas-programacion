@@ -15,6 +15,14 @@ cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. 
     - ***escribir*** 'El monto total con descuento es de: ' + precio_total
 - **fin**
 
+### Diagrama de Flujo
 
+```mermaid
+flowchart TD
+    inicio([inicio_diagrama]) --> inicializar[monto_compra]
+    inicializar --> escribir[\'Ingrese el monto de la compra'/]
+    escribir --> guardarDatosEnVariables[monto_compra]
+    
+```
 
     
