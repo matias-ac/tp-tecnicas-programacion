@@ -12,7 +12,7 @@ es menor no posee descuento.
 
 - ***INICIO***
 1. ***Hacer*** MONTO_COMPRA, como decimal
-2. ***Hacer*** TARJETA, como entero
+2. ***Hacer*** TARJETA <-- "no"
 3. ***Escribir*** "Ingresar monto de la compra"
 4. ***Leer*** MONTO_COMPRA
 5. ***Si*** MONTO_COMPRA <= 2000
@@ -25,6 +25,7 @@ es menor no posee descuento.
           - ***Escribir*** "Monto a pagar", MONTO_COMPRA
         - ***sino***
           - ***Escribir*** "Ingresar 1 si el pago es con tarjeta"
+          - ***Leer*** TARJETA
           - ***Si*** TARJETA = 1
             - ***entonces***
               - ***Hacer*** MONTO_COMPRA <-- MONTO_COMPRA * 0.9
@@ -41,7 +42,7 @@ es menor no posee descuento.
 flowchart TD
     INICIO([INICIO]) -->
     Hacer1[MONTO_COMPRA, como decimal] -->
-    Hacer2[TARJETA, como entero] -->
+    Hacer2[TARJETA <-- 'no'] -->
     Escribir1[\'Ingresar monto de la compra'/] -->
     Hacer3[/MONTO_COMPRA/] -->
     Si1{MONTO_COMPRA <= 2000}
@@ -55,9 +56,9 @@ flowchart TD
                 Escribir3[\'Monto a pagar', MONTO_COMPRA/] -->
                 FIN
             Si2 --sino-->
-                Escribir4[\'Ingresar 1 si el pago es con tarjeta'/] -->
+                Escribir4[\'Ingresar 'si' para pago con tarjeta'/] -->
                 Leer[/TARJETA/] -->
-                Si3{TARJETA = 1}
+                Si3{TARJETA = 'si'}
                   Si3 --entonces-->
                     Hacer5[MONTO_COMPRA <-- MONTO_COMPRA * 0.9] -->
                     Escribir5[\'Monto a pagar', MONTO_COMPRA/] -->
