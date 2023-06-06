@@ -24,9 +24,9 @@ es menor no posee descuento.
           - ***Hacer*** MONTO_COMPRA <-- MONTO_COMPRA * 0.9
           - ***Escribir*** "Monto a pagar", MONTO_COMPRA
         - ***sino***
-          - ***Escribir*** "Ingresar 1 si el pago es con tarjeta"
+          - ***Escribir*** "Ingresar "si" para pago con tarjeta"
           - ***Leer*** TARJETA
-          - ***Si*** TARJETA = 1
+          - ***Si*** TARJETA = "si"
             - ***entonces***
               - ***Hacer*** MONTO_COMPRA <-- MONTO_COMPRA * 0.9
               - ***Escribir*** "Monto a pagar", MONTO_COMPRA
