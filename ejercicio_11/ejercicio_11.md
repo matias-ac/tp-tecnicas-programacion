@@ -10,7 +10,8 @@
     - ***hacer:*** total_sin_descuento <-- producto_1 + producto_2 + producto_3 + producto_4 + producto_5
     - ***escribir:*** "Ingrese el descuento"
     - ***guardar datos en variables:*** descuento 
-    - ***hacer:*** total <-- total_sin_descuento * descuento / 100
+    - ***hacer:*** porcentaje_descuento <-- total_sin_descuento * descuento / 100
+    - ***hacer:*** total <-- total_sin_descuento - porcentaje_descuento
     - ***escribir:*** total
 - **Fin**
 
@@ -22,7 +23,8 @@ flowchart TD
     productos --> suma_productos[total_sin_descuento <-- producto_1 + producto_2 + producto_3 + producto_4 + producto_5]
     suma_productos --> input[\"Ingrese el descuento"/]
     input --> descuento[/descuento/]
-    descuento --> total[total <-- total_sin_descuento * descuento / 100]
+    descuento --> porcentaje_descuento[porcentaje_descuento <-- total_sin_descuento * descuento / 100]
+    porcentaje_descuento --> total[total <-- total_sin_descuento - porcentaje_descuento]
     total --> output[\total/]
     output --> finalizacion([Fin])
     
