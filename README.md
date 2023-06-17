@@ -4,11 +4,11 @@
 
 ## Asignación de ejercicios:
 
-- **Mati**: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45
+- **Mati**: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48
 
-- **Sebas**: 4, 7, 10, 13, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46 
+- **Sebas**: 4, 7, 10, 13, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46, 49
 
-- **Cami**: 5-, 8, 11-, 14-, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44
+- **Cami**: 5-, 8, 11-, 14-, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50
 
 
 ## Mermaid
@@ -186,7 +186,7 @@ creación de los mismos), ***pseudocódigo* (PS)** o ***código en Python* (PY)*
 - El trabajo deberá estar encabezado por los siguientes datos:
     - Apellidos y nombres
     - Correcto electrónico
-    - Se deberá enviar al siguiente correo antes de las 00 hs del día 20 de junio de 2023: pabloaperez@bue.edu.ar
+    - Se deberá enviar al siguiente correo antes de las 00 hs del día 20 de junio de 2023: pabloa.perez@bue.edu.ar
     - Trabajo entregado fuera de termino estará sujeto a aprobación del mismo
 
 **Formato final de entrega:** PDF
@@ -337,3 +337,13 @@ Se debe tener en cuenta que el runner entrena al menos 4 días por semana y quec
 ***45.*** Por medio de un algoritmo, determinar la cantidad semanal de dinero que recibirá cada uno de los n obreros de una empresa. Se sabe que cuando las horas que trabajo un obrero exceden de 40, el resto se convierte en horas extras que se pagan al doble de una hora normal. Cuando las horas extras exceden de 8 se pagan las primeras 8 al doble de lo que se paga por una hora normal y el resto al triple. Se debe tener en cuenta que el valor de una hora normal es de $500. **DF - PS**
 
 ***46.*** Se requiere de un algoritmo que lea los 250.000 votos de los 3 candidatos a intendente de la ciudad. Luego informar el dato del candidato ganador y los porcentajes de este candidato y los demás. (Función Aleatorio devuelve un numero en un rango definido, en este caso del 1 al 3, Ejemplo: Aleatorio(1,3) así defino la función para el seudocódigo). **DF - PS - PY**
+
+***47*** Se tienen 3 arreglos (desordenados) notas1, notas2 y prom, cada arreglo tiene un tamaño de 100 componentes. Se sabe que la cantidad de alumnos que han rendido los dos parciales de la materia son 83.
+Los índices de los arreglos identifican a un alumno a la vez, por ejemplo: notas1[34] y notas2[34] son el mismo alumno. Se requiere que en el arreglo prom se inserte (asignación) el promedio de las dos notas de cada alumno, y que luego el profesor pueda ver por pantalla el promedio de un alumno. **PS - PY**
+Por ejemplo: prom[50]
+
+***48*** Teniendo en cuenta las estructuras del ejercicio anterior, inserte las notas de un alumno (faltó a los 2 parciales) que fue a recuperatorio. Solamente hacer la lógica para un solo arreglo. **PS - PY**
+
+***49*** Teniendo en cuenta las estructuras del ejercicio 47, hay que eliminar a un alumno que reprobó la cursada. Solamente hacer la lógica para un sólo arreglo. **PS - PY**
+
+***50*** Teniendo en cuenta las estructuras del ejercicio 47, se debe modificar la nota de un alumno que fue mal cargada. Solamente hacer la lógica para un sólo arreglo. **PS - PY**
