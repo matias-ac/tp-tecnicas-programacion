@@ -18,7 +18,7 @@ Pseudocodigo
                 - ***entonces*** 
                     - ***hacer***: MAYOR = NUMERO_3
                     - ***escribir*** "El mayor es: ", MAYOR
-                - ***si no *** 
+                - ***si no*** 
                     - ***escribir*** "El mayor es: ", MAYOR
 
 - **Fin**
