@@ -24,7 +24,7 @@ flowchart TD
     LECTURA1[/"PRIMER_NUMERO"/]
     ESCRIBIR2[\"'Ingrese el segundo número:'"/]
     LECTURA2[/"SEGUNDO_NUMERO"/]
-    SI[/"SI PRIMER_NUMERO > SEGUNDO_NUMERO"/]
+    SI{"PRIMER_NUMERO > SEGUNDO_NUMERO"}
     ESCRIBIR_MAYOR[\"PRIMER_NUMERO, 'es mayor que', SEGUNDO_NUMERO"/]
     ESCRIBIR_NO_MAYOR[\"PRIMER_NUMERO, 'no es mayor que', SEGUNDO_NUMERO"/]
     fin([FIN])
