@@ -6,17 +6,17 @@
 
 - **inicio**
     - ***escribir*** 'Ingrese marca y modelo del auto'
-    - ***leer*** marca desde el usuario
-    - ***leer*** modelo desde el usuario
-    - ***escribir*** 'El modelo del auto es:', modelo, 'y la marca es:', marca
+    - ***leer*** MARCA
+    - ***leer*** MODELO
+    - ***escribir*** 'El modelo del auto es:', MODELO, 'y la marca es:', MARCA
 - **fin**
 
 ```mermaid
 flowchart TD
-    inicio([INICIO]) --> escribirConsultaMarca["Escribir 'Ingrese la marca del auto'"]
-    escribirConsultaMarca --> leerMarca["Leer marca desde el usuario"]
-    leerMarca --> escribirConsultaModelo["Escribir 'Ingrese el modelo del auto'"]
-    escribirConsultaModelo --> leerModelo["Leer modelo desde el usuario"]
-    leerModelo --> escribirResultado["Escribir 'El modelo del auto es:', modelo, 'y la marca es:', marca"]
-    escribirResultado --> fin([FIN])
+    INICIO([INICIO]) --> ESCRIBIR_CONSULTA_MARCA[\'Ingrese la marca del auto'/]
+    ESCRIBIR_CONSULTA_MARCA --> MARCA[/"MARCA"/]
+    MARCA --> ESCRIBIR_CONSULTA_MODELO[\'Ingrese el modelo del auto'/]
+    ESCRIBIR_CONSULTA_MODELO --> MODELO[/"MODELO"/]
+    MODELO --> ESCRIBIR_RESULTADO[\'El modelo del auto es:', MODELO, 'y la marca es:', MARCA/]
+    ESCRIBIR_RESULTADO --> FIN([FIN])
 ```

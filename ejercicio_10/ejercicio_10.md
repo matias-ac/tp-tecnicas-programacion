@@ -6,23 +6,35 @@ cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. 
 ### Pseudocódigo
 
 - **inicio**
-    - ***inicializar*** monto_compra
+    - ***inicializar*** MONTO_COMPRA
     - ***escribir***'Ingrese el monto de la compra'
-    - ***guardar datos en variables*** monto_compra
-    - ***guardar datos en variables*** descuento <-- monto_compra * 0.15
-    - ***guardar datos en variables*** precio_total <-- monto_compra - descuento
-    - ***hacer*** precio_total <-- monto_compra - descuento
-    - ***escribir*** 'El monto total con descuento es de: ' + precio_total
+    - ***guardar datos en variables*** MONTO_COMPRA
+    - ***guardar datos en variables*** DESCUENTO <-- MONTO_COMPRA * 0.15
+    - ***guardar datos en variables*** PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO
+    - ***hacer*** PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO
+    - ***escribir*** 'El monto total con descuento es de: ' + PRECIO_TOTAL
 - **fin**
 
 ### Diagrama de Flujo
 
 ```mermaid
 flowchart TD
-    inicio([inicio_diagrama]) --> inicializar[monto_compra]
-    inicializar --> escribir[\'Ingrese el monto de la compra'/]
-    escribir --> guardarDatosEnVariables[monto_compra]
-    
+    inicio([INICIO])
+    inicializar["MONTO_COMPRA"]
+    escribirConsulta["'Ingrese el monto de la compra'"]
+    leerMonto[/MONTO_COMPRA/]
+    calcularDescuento["DESCUENTO <-- MONTO_COMPRA * 0.15"]
+    calcularPrecioTotal["PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO"]
+    escribirResultado[\"'El monto total con descuento es de: ' + precio_total"/]
+    fin([FIN])
+
+    inicio --> inicializar
+    inicializar --> escribirConsulta
+    escribirConsulta --> leerMonto
+    leerMonto --> calcularDescuento
+    calcularDescuento --> calcularPrecioTotal
+    calcularPrecioTotal --> escribirResultado
+    escribirResultado --> fin
 ```
 
     

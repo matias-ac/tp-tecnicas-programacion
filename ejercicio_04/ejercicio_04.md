@@ -5,11 +5,11 @@ Escribir un algoritmo que permita al usuario ingresar dos números (el 1er numer
 ### Pseudocódigo
 
 - **inicio**
-    - ***inicializar*** radicando,indice <-- enteros
+    - ***inicializar*** RADICANDO,INDICE <-- enteros
     - ***escribir*** 'Ingrese un radicando y un indice'
-    - ***leer*** radicando,indice
-    - ***hacer***  resultado_raiz <-- radicando ** (1/indice)
-    - ***escribir*** resultado_raiz
+    - ***leer*** RADICANDO,INDICE
+    - ***hacer***  RESULTADO_RAIZ <-- RADICANDO ** (1/INDICE)
+    - ***escribir*** RESULTADO_RAIZ
 - **fin**
 
 
@@ -17,11 +17,21 @@ Escribir un algoritmo que permita al usuario ingresar dos números (el 1er numer
 
 ```mermaid
 flowchart TD
-    INICIO([INICIO]) --> ESCRIBIR_CONSULTA_MARCA[/'Ingrese la marca del auto'/]
-    ESCRIBIR_CONSULTA_MARCA --> MARCA["MARCA"]
-    MARCA --> ESCRIBIR_CONSULTA_MODELO[\'Ingrese el modelo del auto'/]
-    ESCRIBIR_CONSULTA_MODELO --> MODELO["MODELO"]
-    MODELO --> ESCRIBIR_RESULTADO[\'El modelo del auto es:', MODELO, 'y la marca es:', MARCA/]
-    ESCRIBIR_RESULTADO --> FIN([FIN])
+    inicio([INICIO])
+    inicializar["RADICANDO, INDICE <-- enteros"]
+    escribirConsulta[\'Ingrese un radicando y un indice'/]
+    leerRadicando[/RADICANDO/]
+    leerIndice[/INDICE/]
+    hacerResultado["RESULTADO_RAIZ <-- RADICANDO ** (1/INDICE)"]
+    escribirResultado[\RESULTADO_RAIZ/]
+    fin([FIN])
+
+    inicio --> inicializar
+    inicializar --> escribirConsulta
+    escribirConsulta --> leerRadicando
+    leerRadicando --> leerIndice
+    leerIndice --> hacerResultado
+    hacerResultado --> escribirResultado
+    escribirResultado --> fin
 ```
 

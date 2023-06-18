@@ -6,15 +6,39 @@ Se requiere un algoritmo que calcule el monto a abonar por el servicio de luz el
 
 - **inicio**
     - ***escribir*** "Ingrese el valor anterior del medidor:"
-    - ***leer*** valor_anterior desde el usuario
+    - ***leer*** VALOR_ANTERIOR
     - ***escribir*** "Ingrese el valor actual del medidor:"
-    - ***leer*** valor_actual desde el usuario
+    - ***leer*** VALOR_ACTUAL
+    - ***calcular*** CONSUMO <-- VALOR_ACTUAL - VALOR_ANTERIOR
+    - ***definir*** COSTO_POR_KW <-- 125.60
+    - ***calcular*** TOTAL_FACTURA <-- CONSUMO * COSTO_POR_KW
 
-    - ***calcular*** consumo <-- valor_actual - valor_anterior
-    - ***definir*** costo_por_kw <-- 125.60
-    - ***calcular*** total_factura <-- consumo * costo_por_kw
-
-    - ***escribir*** "El monto a abonar por el servicio de luz eléctrica es de: $", total_factura
+    - ***escribir*** "El monto a abonar por el servicio de luz eléctrica es de: , TOTAL_FACTURA
 - **fin**
 
 
+### Diagrama de flujo
+
+```mermaid
+flowchart TD
+    inicio([INICIO])
+    ESCRIBIR1[\"'Ingrese el valor anterior del medidor:'"/]
+    LECTURA1[/"VALOR_ANTERIOR"/]
+    ESCRIBIR2[\"'Ingrese el valor actual del medidor:'"/]
+    LECTURA2[/"VALOR_ACTUAL"/]
+    CALCULO1["CONSUMO <-- VALOR_ACTUAL - VALOR_ANTERIOR"]
+    DEFINIR1[/"COSTO_POR_KW <-- 125.60"/]
+    CALCULO2["TOTAL_FACTURA <-- CONSUMO * COSTO_POR_KW"]
+    ESCRIBIR_RESULTADO[\"'El monto a abonar por el servicio de luz eléctrica es de: TOTAL_FACTURA"/]
+    fin([FIN])
+
+    inicio --> ESCRIBIR1
+    ESCRIBIR1 --> LECTURA1
+    LECTURA1 --> ESCRIBIR2
+    ESCRIBIR2 --> LECTURA2
+    LECTURA2 --> CALCULO1
+    CALCULO1 --> DEFINIR1
+    DEFINIR1 --> CALCULO2
+    CALCULO2 --> ESCRIBIR_RESULTADO
+    ESCRIBIR_RESULTADO --> fin
+```
