@@ -21,7 +21,7 @@ Pseudocodigo
                 - ***entonces*** 
                     - ***hacer***: COSTO_TOTAL = 30 * 6.03
                     - ***hacer***: KW_RESTANTE <--- KW_MENSUALES - 30
-                    -***SI*** KW_RESTANTE <= 90
+                    - ***SI*** KW_RESTANTE <= 90
                         - **entonces**
                             - **hacer** COSTO_TOTAL = COSTO_TOTAL + (KW_RESTANTES * 6.19)
                             - **ESCRIBIR** "El costo de la factura es: ", COSTO_TOTAL
