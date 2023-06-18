@@ -38,13 +38,13 @@ Pseudocodigo
                                     - **HACER** KW_RESTANTE = KW_RESTANTE - 170
                                     - **HACER** COSTO_TOTAL = COSTO_TOTAL + (KR_RESTANTE * 7.24)
                                     - **ESCRIBIR** "El costo de la factura es: ", COSTO_TOTAL
-                - **sino**
-                    - **hacer** COSTO_TOTAL = 30 * 6.03
-                    - **hacer** COSTO_TOTAL = COSTO_TOTAL + (90 * 6.19)
-                    - **hacer** COSTO_TOTAL = COSTO_TOTAL + (80 * 6.78)
-                    - **hacer** KW_RESTANTE = KW_MENSUALES - 200
-                    - **hacer** COSTO_TOTAL = COSTO_TOTAL + (KW_RESTANTE * 7.24)
-                    - **ESCRIBIR** "El costo de la factura es: ", COSTO_TOTAL
+            - **sino**
+                - **hacer** COSTO_TOTAL = 30 * 6.03
+                - **hacer** COSTO_TOTAL = COSTO_TOTAL + (90 * 6.19)
+                - **hacer** COSTO_TOTAL = COSTO_TOTAL + (80 * 6.78)
+                 - **hacer** KW_RESTANTE = KW_MENSUALES - 200
+                - **hacer** COSTO_TOTAL = COSTO_TOTAL + (KW_RESTANTE * 7.24)
+                - **ESCRIBIR** "El costo de la factura es: ", COSTO_TOTAL
 
 
 - **Fin**
