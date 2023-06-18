@@ -5,23 +5,37 @@ Se requiere un algoritmo que calcule el sueldo neto de un trabajador. Para ello,
 ### Pseudocódigo
 
 - **inicio**
-    - ***función*** calcularSueldoNeto():
-        - ***escribir*** "Ingrese el monto a cobrar por hora:"
-        - ***leer*** monto_por_hora desde el usuario
-        - ***escribir*** "Ingrese el total de horas trabajadas:"
-        - ***leer*** total_horas_trabajadas desde el usuario
-
-        - ***calcular*** horas_extras <-- máximo(total_horas_trabajadas - 160, 0)
-        - ***calcular*** valor_horas_extra <-- monto_por_hora * 2
-        - ***calcular*** total_horas_extra <-- valor_horas_extra * horas_extras
-
-        - ***calcular*** sueldo_normal <-- monto_por_hora * 160
-        - ***calcular*** sueldo_total_extra <-- sueldo_normal + total_horas_extra
-
-        - ***si*** total_horas_trabajadas < 160:
-            - ***escribir*** "El sueldo total es: $", sueldo_normal
-        - ***sino***:
-            - ***escribir*** "El sueldo total es: $", sueldo_total_extra
-
-    - ***llamar*** calcularSueldoNeto()
+    - **escribir** "Ingrese el monto a cobrar por hora:"
+    - **leer** MONTO_POR_HORA
+    - **escribir** "Ingrese el total de horas trabajadas:"
+    - **leer** TOTAL_HORAS_TRABAJADAS
+    - **hacer** HORAS_EXTRAS <-- máximo(TOTAL_HORAS_TRABAJADAS - 160, 0)
+    - **hacer** VALOR_HORAS_EXTRA <-- MONTO_POR_HORA * 2
+    - **hacer** SUELDO_NORMAL <-- MONTO_POR_HORA * 160
+    - **hacer** SUELDO_TOTAL_EXTRA <-- SUELDO_NORMAL + (VALOR_HORAS_EXTRA * HORAS_EXTRAS)
+    - **si** TOTAL_HORAS_TRABAJADAS > 160:
+        - **escribir** "El sueldo total es:  SUELDO_TOTAL_EXTRA
+    - **sino**:
+        - **escribir** "El sueldo total es: $", SUELDO_NORMAL
 - **fin**
+
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    inicio([INICIO])
+    inicio --> escribir[\"'Ingrese el monto a cobrar por hora:'"/]
+    escribir --> leer1[/MONTO_POR_HORA/]
+    leer1 --> escribir2[\"'Ingrese el total de horas trabajadas:'"/]
+    escribir2 --> leer2[/TOTAL_HORAS_TRABAJADAS/]
+    leer2 --> calcular1[HORAS_EXTRAS <-- TOTAL_HORAS_TRABAJADAS - 160]
+    calcular1 --> calcular2[VALOR_HORAS_EXTRA = MONTO_POR_HORA * 2]
+    calcular2 --> calcular3[SUELDO_NORMAL <-- MONTO_POR_HORA * 160]
+    calcular3 --> calcular4[SUELDO_TOTAL_EXTRA <-- SUELDO_NORMAL + VALOR_HORAS_EXTRA * HORAS_EXTRAS]
+    calcular4 --> si{TOTAL_HORAS_TRABAJADAS > 160}
+    si --si --> escribir3[\"'El sueldo total es: SUELDO_TOTAL_EXTRA"/]
+    escribir3 --> fin([FIN])
+    si --no --> escribir4[\"'El sueldo total es: SUELDO_NORMAL"/]
+    escribir4 --> fin
+```

@@ -6,11 +6,11 @@ cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. 
 ### Pseudocódigo
 
 - **inicio**
-    - ***inicializar*** MONTO_COMPRA
+    - ***hacer*** MONTO_COMPRA
     - ***escribir***'Ingrese el monto de la compra'
-    - ***guardar datos en variables*** MONTO_COMPRA
-    - ***guardar datos en variables*** DESCUENTO <-- MONTO_COMPRA * 0.15
-    - ***guardar datos en variables*** PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO
+    - ***hacer*** MONTO_COMPRA
+    - ***hacer*** DESCUENTO <-- MONTO_COMPRA * 0.15
+    - ***hacer*** PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO
     - ***hacer*** PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO
     - ***escribir*** 'El monto total con descuento es de: ' + PRECIO_TOTAL
 - **fin**

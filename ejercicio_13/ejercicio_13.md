@@ -9,9 +9,9 @@ Se requiere un algoritmo que calcule el monto a abonar por el servicio de luz el
     - ***leer*** VALOR_ANTERIOR
     - ***escribir*** "Ingrese el valor actual del medidor:"
     - ***leer*** VALOR_ACTUAL
-    - ***calcular*** CONSUMO <-- VALOR_ACTUAL - VALOR_ANTERIOR
+    - ***hacer*** CONSUMO <-- VALOR_ACTUAL - VALOR_ANTERIOR
     - ***definir*** COSTO_POR_KW <-- 125.60
-    - ***calcular*** TOTAL_FACTURA <-- CONSUMO * COSTO_POR_KW
+    - ***hacer*** TOTAL_FACTURA <-- CONSUMO * COSTO_POR_KW
 
     - ***escribir*** "El monto a abonar por el servicio de luz eléctrica es de: , TOTAL_FACTURA
 - **fin**

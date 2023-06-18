@@ -5,7 +5,7 @@ Escribir un algoritmo que permita al usuario ingresar dos números (el 1er numer
 ### Pseudocódigo
 
 - **inicio**
-    - ***inicializar*** RADICANDO,INDICE <-- enteros
+    - ***hacer*** RADICANDO,INDICE <-- enteros
     - ***escribir*** 'Ingrese un radicando y un indice'
     - ***leer*** RADICANDO,INDICE
     - ***hacer***  RESULTADO_RAIZ <-- RADICANDO ** (1/INDICE)
