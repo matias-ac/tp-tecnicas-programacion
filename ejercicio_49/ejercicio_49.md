@@ -24,3 +24,4 @@ Teniendo en cuenta las estructuras del ejercicio 47, hay que eliminar a un alumn
 
     - ***escribir*** "El promedio del alumno", indice_alumno, "es:", prom[indice_alumno]
 - **fin**
+

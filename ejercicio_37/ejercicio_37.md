@@ -29,3 +29,10 @@ Se requiere de un algoritmo que permita ingresar los registros de un censo hasta
     - ***escribir*** "Promedio de edad:", promedio_edad
     - ***escribir*** "Cantidad de personas con acceso a Internet:", personas_con_internet
 - **fin**
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    
+```

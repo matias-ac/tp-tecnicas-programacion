@@ -35,3 +35,10 @@ Se requiere de un algoritmo que lea los 250.000 votos de los 3 candidatos a inte
     - ***escribir*** "Porcentaje de votos del candidato 2:", porcentaje_candidato2, "%"
     - ***escribir*** "Porcentaje de votos del candidato 3:", porcentaje_candidato3, "%"
 - **fin**
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    
+```

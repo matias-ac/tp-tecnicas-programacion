@@ -18,3 +18,10 @@ Se requiere de un algoritmo que permita el ingreso de las edades de un grupo de 
 
     - ***escribir*** "El promedio de edades es:", promedio
 - **fin**
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    
+```

@@ -40,3 +40,9 @@ En un teatro se otorgan descuentos según la edad del cliente. Determinar la can
     - ***escribir*** "Dinero perdido por la categoría 4:", dinero_perdido_categoria4
 - **fin**
 
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    
+```

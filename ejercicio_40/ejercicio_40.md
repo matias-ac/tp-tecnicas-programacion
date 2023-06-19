@@ -23,3 +23,10 @@ Cuando el gerente termine de ingresar los sueldos y calcular los aumentos, infor
     - ***escribir*** "El dinero total destinado a aumentos es:", total_aumentos
     - ***escribir*** "El monto total de sueldos a depositar es:", total_sueldos
 - **fin**
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    
+```

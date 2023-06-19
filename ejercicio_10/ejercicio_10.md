@@ -1,7 +1,7 @@
 ## Consigna:
 
 Se necesita de un algoritmo que calcule la cantidad de dinero que deberá pagar un cliente, teniendo en
-cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. DF – PS - PY
+cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. **DF – PS - PY**
 
 ### Pseudocódigo
 
