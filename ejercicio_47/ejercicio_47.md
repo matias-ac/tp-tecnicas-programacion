@@ -6,20 +6,26 @@ Por ejemplo: prom[50]
 
 ### Pseudocódigo
 
-- **inicio**
-    - ***importar*** biblioteca random
-    
-    - ***definir variables*** notas1, notas2, prom <-- arreglos de tamaño 100
-    - ***definir variable*** cantidad_alumnos <-- 83
+- **Inicio**
+    - **Hacer**: 
+        - notas_1 = [0] * 100
+        - notas_2 = [0] * 100
+        - PROM = [0] * 100
+        - I = 1
 
-    - ***para cada*** i en el rango desde 0 hasta cantidad_alumnos - 1:
-        - ***definir variable*** promedio <-- (notas1[i] + notas2[i]) / 2
-        - ***asignar*** prom[i] <-- promedio
-
-    - ***escribir*** "Ingrese el índice del alumno a consultar:"
-    - ***leer*** indice_alumno desde el usuario
-
-    - ***escribir*** "El promedio del alumno", indice_alumno, "es:", prom[indice_alumno]
+    - **Repetir** I <= 83
+        - **Escribir** "Ingrese la nota del primer parcial del alumno", [i]
+        - **Leer** NOTA_1_ALUMNO
+        - **Hacer** NOTAS_1[I] = NOTA_1_ALUMNO
+        - **Escribir** "Ingrese la nota del segundo parcial del alumno", [i]
+        - **Leer** NOTA_2_ALUMNO
+        - **Hacer** NOTAS_2[I] = NOTA_2_ALUMNO
+        - **Hacer** PROM[I] = (NOTAS_1[I] + NOTAS_2[I] / 2)
+        - **Hacer** I = I + 1
+    - **Fin del ciclo**
+    - **Escribir**: "Ingrese el numero de un alumno para ver su promedio"
+    - **Leer**: ALUMNO 
+    - **Escribir** "El promedio del alumno ", ALUMNO, "es: ", PROM[ALUMNO]
 - **fin**
 
 
