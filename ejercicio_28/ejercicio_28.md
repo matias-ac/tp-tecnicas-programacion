@@ -23,4 +23,5 @@ flowchart TD
     leer1 --> inicializar[SUMA <-- 0]
     inicializar --> si{for i=0, NUMERO + 1 <-- SUMA += i}
     si --> escribir2[\"La suma de los números anteriores a',NUMERO, 'es',SUMA"/]
+    escribir2 --> fin([Fin])
 ```

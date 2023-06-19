@@ -21,7 +21,7 @@ flowchart TD
     inicio --> escribir1[\"'Ingrese qué tabla de multiplicar precisa:'"/]
     escribir1 --> leer1[/NUMERO/]
     leer1 --> escribir2[\"'Tabla de multiplicar del', NUMERO"/]
-    escribir2 --> si{for i <= 11}
+    escribir2 --> si{i <= 11}
     si --> calcular["RESULTADO <-- NUMERO * i"]
     calcular --> escribir3[\"NUMERO, 'x', i, '=', RESULTADO"/]
     escribir3 --> fin([FIN])
