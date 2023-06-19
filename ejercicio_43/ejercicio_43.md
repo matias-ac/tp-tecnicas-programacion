@@ -17,14 +17,11 @@ En un teatro se otorgan descuentos según la edad del cliente. Determinar la can
 
     - ***escribir*** "Ingrese la cantidad de clientes:"
     - ***leer*** cantidad_clientes desde el usuario
-
     - ***para cada*** i en el rango desde 1 hasta cantidad_clientes:
         - ***escribir*** "Ingrese la edad del cliente", i, ":"
         - ***leer*** edad_cliente desde el usuario
-
         - ***si*** edad_cliente < 5:
             - ***continuar*** (saltar a la siguiente iteración del bucle)
-
         - ***si*** edad_cliente >= 5 y edad_cliente <= 14:
             - ***incrementar*** dinero_perdido_categoria1 <-- dinero_perdido_categoria1 + (precio_asiento * 0.35)
         - ***sino si*** edad_cliente >= 15 y edad_cliente <= 24:
@@ -33,7 +30,6 @@ En un teatro se otorgan descuentos según la edad del cliente. Determinar la can
             - ***incrementar*** dinero_perdido_categoria3 <-- dinero_perdido_categoria3 + (precio_asiento * 0.20)
         - ***sino***:
             - ***incrementar*** dinero_perdido_categoria4 <-- dinero_perdido_categoria4 + (precio_asiento * 0.15)
-
     - ***escribir*** "Dinero perdido por la categoría 1:", dinero_perdido_categoria1
     - ***escribir*** "Dinero perdido por la categoría 2:", dinero_perdido_categoria2
     - ***escribir*** "Dinero perdido por la categoría 3:", dinero_perdido_categoria3

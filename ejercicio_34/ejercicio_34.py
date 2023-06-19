@@ -5,8 +5,8 @@ edades = []
 
 for i in range(cantidad_personas):
     edad = int(input("Ingrese la edad de la persona {}: ".format(i + 1)))
-    edades.append(edad)
+    edades += [edad]
 
-    promedio = sum(edades) / cantidad_personas
+promedio = sum(edades) / cantidad_personas
 
-print("El promedio de edades es:",promedio)
+print("El promedio de edades es:", promedio)

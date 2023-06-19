@@ -5,34 +5,32 @@ Se requiere de un algoritmo que permita ingresar los registros de un censo hasta
 ### Pseudocódigo
 
 - **inicio**
-    - ***inicializar*** personas_censadas, suma_edades, personas_con_internet <-- 0
-
+    - ***hacer*** PERSONAS_CENSADAS, SUMA_EDADES, PERSONAS_CON_INTERNET <-- 0
     - ***mientras*** Verdadero:
         - ***escribir*** "¿Desea ingresar un nuevo registro? (s/n):"
-        - ***leer*** respuesta desde el usuario
-        - ***si*** respuesta en minúsculas es igual a "n":
+        - ***leer*** RESPUESTA
+        - ***si*** RESPUESTA en minúsculas es igual a "n":
             - ***romper el bucle***
-        
         - ***escribir*** "Ingrese la edad de la persona:"
-        - ***leer*** edad desde el usuario
-        - ***incrementar*** suma_edades <-- suma_edades + edad
-        - ***incrementar*** personas_censadas
-
+        - ***leer*** EDAD
+        - ***hacer*** SUMA_EDADES <-- SUMA_EDADES + EDAD
+        - ***hacer*** PERSONAS_CENSADAS
         - ***escribir*** "¿Tiene acceso a Internet en su hogar? (s/n):"
-        - ***leer*** tiene_internet desde el usuario
-        - ***si*** tiene_internet en minúsculas es igual a "s":
-            - ***incrementar*** personas_con_internet
-
-    - ***calcular*** promedio_edad <-- suma_edades / personas_censadas
-
-    - ***escribir*** "Cantidad de personas censadas:", personas_censadas
-    - ***escribir*** "Promedio de edad:", promedio_edad
-    - ***escribir*** "Cantidad de personas con acceso a Internet:", personas_con_internet
+        - ***leer*** TIENE_INTERNET
+        - ***si*** TIENE_INTERNET en minúsculas es igual a "s":
+            - ***hacer*** PERSONAS_CON_INTERNET
+    - ***hacer*** PROMEDIO_EDAD <-- SUMA_EDADES / PERSONAS_CENSADAS
+    - ***escribir*** "Cantidad de personas censadas:", PERSONAS_CENSADAS
+    - ***escribir*** "Promedio de edad:", PROMEDIO_EDAD
+    - ***escribir*** "Cantidad de personas con acceso a Internet:", PERSONAS_CON_INTERNET
 - **fin**
 
 ### Diagrama de Flujo
 
 ```mermaid
 flowchart TD
-    
+    inicio([INICIO]) --> inicializar["PERSONAS_CENSADAS, SUMA_EDADES, PERSONAS_CON_INTERNET <-- 0"]
+    inicializar --> mientras{"while = TRUE"}
+    mientras --> escribir1[\"'¿Desea ingresar un nuevo registro? s/n'"/]
+    escribir1 --> leer1["Leer respuesta desde el usuario"]
 ```
