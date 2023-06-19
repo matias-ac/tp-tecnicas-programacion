@@ -14,18 +14,34 @@ Calcule el importe TOTAL sumando los tres importes anteriores y el promedio de v
 
 - **inicio**
     - ***escribir*** "Ingrese el importe de ventas de refacciones:"
-    - ***leer*** importe_ventas_refacciones desde el usuario
+    - ***leer*** IMPORTE_VENTAS_REFACCIONES
     - ***escribir*** "Ingrese el importe de ventas de servicio:"
-    - ***leer*** importe_ventas_servicio desde el usuario
+    - ***leer*** IMPORTE_VENTAS_SERVICIO
     - ***escribir*** "Ingrese el importe de ventas de autos y camiones:"
-    - ***leer*** importe_ventas_autos_camiones desde el usuario
+    - ***leer*** IMPORTE_VENTAS_AUTOS_CAMIONES
+    - ***hacer*** IMPORTE_TOTAL_VENTAS <-- IMPORTE_VENTAS_REFACCIONES + IMPORTE_VENTAS_SERVICIO + IMPORTE_VENTAS_AUTOS_CAMIONES
+    - ***hacer*** IMPORTE_VENTAS <-- IMPORTE_TOTAL_VENTAS / 3
 
-    - ***calcular*** importe_total_ventas <-- importe_ventas_refacciones + importe_ventas_servicio + importe_ventas_autos_camiones
-    - ***calcular*** promedio_ventas <-- importe_total_ventas / 3
-
-    - ***si*** promedio_ventas >= 50000:
+    - ***si*** IMPORTE_VENTAS >= 50000:
         - ***escribir*** "Se alcanzó el objetivo"
     - ***sino***:
         - ***escribir*** "Buscar nuevas estrategias de ventas"
 - **fin**
 
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    inicio([INICIO])
+    inicio --> escribir1[\"'Ingrese el importe de ventas de refacciones:'"/]
+    escribir1 --> leer1[/IMPORTE_VENTAS_REFACCIONES/]
+    leer1 --> escribir2[\"'Ingrese el importe de ventas de servicio:'"/]
+    escribir2 --> leer2[/IMPORTE_VENTAS_SERVICIO/]
+    leer2 --> escribir3[\"'Ingrese el importe de ventas de autos y camiones:'"/]
+    escribir3 --> leer3[/IMPORTE_VENTAS_AUTOS_CAMIONES/]
+    leer3 --> calcular1[IMPORTE_TOTAL_VENTAS <-- IMPORTE_VENTAS_REFACCIONES + IMPORTE_VENTAS_SERVICIO + IMPORTE_VENTAS_AUTOS_CAMIONES]
+    calcular1 --> calcular2[PROMEDIO_VENTAS <-- IMPORTE_TOTAL_VENTAS / 3]
+    calcular2 --> si{PROMEDIO_VENTAS >= 50000}
+    si --si --> escribir4[\"Escribir 'Se alcanzó el objetivo'"/]
+    si -- no --> escribir5[\"Escribir 'Buscar nuevas estrategias de ventas'"/]
+```

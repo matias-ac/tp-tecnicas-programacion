@@ -6,11 +6,21 @@ Se requiere de un algoritmo que lea un número y calcule la suma de los números
 
 - **inicio**
     - ***escribir*** "Ingrese un número:"
-    - ***leer*** numero desde el usuario
-    - ***inicializar*** suma <-- 0
-
-    - ***para cada*** i en el rango desde 0 hasta numero (inclusive):
-        - ***incrementar*** suma <-- suma + i
-
-    - ***escribir*** "La suma de los números anteriores a", numero, "es", suma
+    - ***leer*** NUMERO
+    - ***hacer*** SUMA <-- 0
+    - ***para cada*** i en el rango desde 0 hasta NUMERO (inclusive):
+        - ***hacer*** SUMA <-- SUMA + i
+    - ***escribir*** "La suma de los números anteriores a", NUMERO, "es", SUMA
 - **fin**
+
+### Diagrama de Flujo
+
+```mermaid
+flowchart TD
+    inicio([INICIO])
+    inicio --> escribir1[\"'Ingrese un número:'"/]
+    escribir1 --> leer1[/NUMERO/]
+    leer1 --> inicializar[SUMA <-- 0]
+    inicializar --> si{CICLO PARA i desde 0 hasta NUMERO <-- SUMA += i}
+    si --> escribir2[\"La suma de los números anteriores a',NUMERO, 'es',SUMA"/]
+```
