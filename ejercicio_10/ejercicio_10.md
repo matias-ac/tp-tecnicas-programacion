@@ -21,7 +21,7 @@ cuenta el monto total de la compra y que la tienda ofrece un descuento del 15%. 
 flowchart TD
     inicio([INICIO])
     inicializar["MONTO_COMPRA"]
-    escribirConsulta["'Ingrese el monto de la compra'"]
+    escribirConsulta[\"'Ingrese el monto de la compra'"/]
     leerMonto[/MONTO_COMPRA/]
     calcularDescuento["DESCUENTO <-- MONTO_COMPRA * 0.15"]
     calcularPrecioTotal["PRECIO_TOTAL <-- MONTO_COMPRA - DESCUENTO"]

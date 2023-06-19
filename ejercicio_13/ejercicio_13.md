@@ -27,7 +27,7 @@ flowchart TD
     ESCRIBIR2[\"'Ingrese el valor actual del medidor:'"/]
     LECTURA2[/"VALOR_ACTUAL"/]
     CALCULO1["CONSUMO <-- VALOR_ACTUAL - VALOR_ANTERIOR"]
-    DEFINIR1[/"COSTO_POR_KW <-- 125.60"/]
+    DEFINIR1["COSTO_POR_KW <-- 125.60"]
     CALCULO2["TOTAL_FACTURA <-- CONSUMO * COSTO_POR_KW"]
     ESCRIBIR_RESULTADO[\"'El monto a abonar por el servicio de luz eléctrica es de: TOTAL_FACTURA"/]
     fin([FIN])

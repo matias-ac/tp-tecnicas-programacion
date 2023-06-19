@@ -12,11 +12,11 @@ Cuando el gerente termine de ingresar los sueldos y calcular los aumentos, infor
         - ***si*** sueldo_actual es igual a 0:
             - ***salir del bucle***
         - ***si*** sueldo_actual es menor a 50.000:
-            - ***calcular*** aumento <-- sueldo_actual * 0.15
-            - ***calcular*** sueldo_final <-- sueldo_actual + aumento
+            - ***hacer*** aumento <-- sueldo_actual * 0.15
+            - ***hacer*** sueldo_final <-- sueldo_actual + aumento
         - ***sino***:
-            - ***calcular*** aumento <-- sueldo_actual * 0.10
-            - ***calcular*** sueldo_final <-- sueldo_actual + aumento
+            - ***hacer*** aumento <-- sueldo_actual * 0.10
+            - ***hacer*** sueldo_final <-- sueldo_actual + aumento
         - ***acumular*** aumento en total_aumentos
         - ***acumular*** sueldo_final en total_sueldos
         - ***escribir*** "Monto final del sueldo:", sueldo_final
