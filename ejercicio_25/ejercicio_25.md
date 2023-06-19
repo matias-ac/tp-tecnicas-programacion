@@ -42,6 +42,8 @@ flowchart TD
     leer3 --> calcular1[IMPORTE_TOTAL_VENTAS <-- IMPORTE_VENTAS_REFACCIONES + IMPORTE_VENTAS_SERVICIO + IMPORTE_VENTAS_AUTOS_CAMIONES]
     calcular1 --> calcular2[PROMEDIO_VENTAS <-- IMPORTE_TOTAL_VENTAS / 3]
     calcular2 --> si{PROMEDIO_VENTAS >= 50000}
-    si --si --> escribir4[\"Escribir 'Se alcanzó el objetivo'"/]
-    si -- no --> escribir5[\"Escribir 'Buscar nuevas estrategias de ventas'"/]
+    si --si --> escribir4[\"'Se alcanzó el objetivo'"/]
+    si -- no --> escribir5[\"'Buscar nuevas estrategias de ventas'"/]
+    escribir4 --> fin([FIN])
+    escribir5 --> fin([FIN])
 ```
