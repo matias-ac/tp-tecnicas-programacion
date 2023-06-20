@@ -22,6 +22,7 @@ Pseudocodigo:
         - **Hacer** MENOR = NUMERO
     - **Hacer**: SUMATORIA + = NUMERO
     - **Hacer**: CANTIDAD += 1
+    - **Fin del ciclo**
     - **Escribir**:
         - "La sumatoria de los valores es: ", SUMATORIA
         - "La cantidad de numeros ingresados: ", CANTIDAD
