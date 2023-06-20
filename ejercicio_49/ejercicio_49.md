@@ -5,17 +5,17 @@ Teniendo en cuenta las estructuras del ejercicio 47, hay que eliminar a un alumn
 ### Pseudocódigo
 
 - **inicio**
-    - ***definir variables*** notas, prom <-- arreglos de tamaño 100
-    - ***definir variable*** cantidad_alumnos <-- 83
-    - ***para cada*** i en el rango desde 0 hasta cantidad_alumnos - 1:
-        - ***definir variable*** promedio <-- (notas[i][0] + notas[i][1]) / 2
-        - ***asignar*** prom[i] <-- promedio
-    - ***escribir*** "Ingrese el índice del alumno a eliminar:"
-    - ***leer*** indice_alumno desde el usuario
-    - ***eliminar*** el alumno en la posición indice_alumno en las listas notas y prom
-    - ***escribir*** "El alumno ha sido eliminado."
-    - ***escribir*** "Ingrese el índice del alumno a consultar:"
-    - ***leer*** indice_alumno desde el usuario
-    - ***escribir*** "El promedio del alumno", indice_alumno, "es:", prom[indice_alumno]
+    - ***Hacer*** NOTAS, PROM <-- arreglos de tamaño 100
+    - ***Hacer*** CANTIDAD_ALUMNOS <-- 83
+    - ***para cada*** i en el rango desde 0 hasta CANTIDAD_ALUMNOS - 1:
+        - ***Hacer*** PROMEDIO <-- (NOTAS[i][0] + NOTAS[i][1]) / 2
+        - ***Hacer*** PROM[i] <-- PROMEDIO
+    - ***Escribir*** "Ingrese el índice del alumno a eliminar:"
+    - ***Leer*** INDICE_ALUMNO
+    - ***Eliminar*** el alumno en la posición INDICE_ALUMNO en las listas NOTAS y PROM
+    - ***Escribir*** "El alumno ha sido eliminado."
+    - ***Escribir*** "Ingrese el índice del alumno a consultar:"
+    - ***Leer*** INDICE_ALUMNO
+    - ***Escribir*** "El promedio del alumno", INDICE_ALUMNO, "es:", PROM[INDICE_ALUMNO]
 - **fin**
 
