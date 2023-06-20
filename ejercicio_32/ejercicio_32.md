@@ -14,7 +14,17 @@ Pseudocodigo:
         - NUMERO_INGRESADO <--- ENTERO
     - **Mientras** NUMERO_INGRESADO <> 0 **Repetir**
     - **Escribir**: "Ingrese numeros positivos, para terminar ingrese 0"
-    - **Leer** NUMERO_INGRESADO
-    - **Escribir**: NUMERO_INGRESADO
-
+    - **Leer** NUMERO
+    - **Hacer**: NUMERO_INGRESADO = NUMERO
+    - **SI** NUMERO > MAYOR
+        - **Hacer** MAYOR = NUMERO
+    - **SI** NUMERO < MENOR
+        - **Hacer** MENOR = NUMERO
+    - **Hacer**: SUMATORIA + = NUMERO
+    - **Hacer**: CANTIDAD += 1
+    - **Escribir**:
+        - "La sumatoria de los valores es: ", SUMATORIA
+        - "La cantidad de numeros ingresados: ", CANTIDAD
+        - "El mayor numero es: ", MAYOR
+        - "El menor numero es: ", MENOR
 - **Fin**
