@@ -2,35 +2,29 @@
 
 import random
 
-def Aleatorio(inicio, fin):
-    return random.randint(inicio, fin)
+total_votos_candidato1 = 0
+total_votos_candidato2 = 0
+total_votos_candidato3 = 0
+total_votos = 250000
 
-votos_candidato1 = 0
-votos_candidato2 = 0
-votos_candidato3 = 0
-
-for i in range(1, 250001):
-    voto = Aleatorio(1, 3)
+for voto in range(total_votos):
+    numero_candidato = random.randint(1, 3)
     
-    if voto == 1:
-        votos_candidato1 += 1
-    elif voto == 2:
-        votos_candidato2 += 1
+    if numero_candidato == 1:
+        total_votos_candidato1 += 1
+    elif numero_candidato == 2:
+        total_votos_candidato2 += 1
     else:
-        votos_candidato3 += 1
+        total_votos_candidato3 += 1
 
-porcentaje_candidato1 = (votos_candidato1 / 250000) * 100
-porcentaje_candidato2 = (votos_candidato2 / 250000) * 100
-porcentaje_candidato3 = (votos_candidato3 / 250000) * 100
+porcentaje_candidato1 = (total_votos_candidato1 / total_votos) * 100
+porcentaje_candidato2 = (total_votos_candidato2 / total_votos) * 100
+porcentaje_candidato3 = (total_votos_candidato3 / total_votos) * 100
 
-if votos_candidato1 > votos_candidato2 and votos_candidato1 > votos_candidato3:
-    print("El candidato ganador es el candidato 1")
-elif votos_candidato2 > votos_candidato1 and votos_candidato2 > votos_candidato3:
-    print("El candidato ganador es el candidato 2")
+if total_votos_candidato1 > total_votos_candidato2 and total_votos_candidato1 > total_votos_candidato3:
+    print("El candidato 1 es el ganador con", porcentaje_candidato1, "% de los votos.")
+elif total_votos_candidato2 > total_votos_candidato1 and total_votos_candidato2 > total_votos_candidato3:
+    print("El candidato 2 es el ganador con", porcentaje_candidato2, "% de los votos.")
 else:
-    print("El candidato ganador es el candidato 3")
-
-print("Porcentaje de votos del candidato 1:", porcentaje_candidato1, "%")
-print("Porcentaje de votos del candidato 2:", porcentaje_candidato2, "%")
-print("Porcentaje de votos del candidato 3:", porcentaje_candidato3, "%")
+    print("El candidato 3 es el ganador con", porcentaje_candidato3, "% de los votos.")
 

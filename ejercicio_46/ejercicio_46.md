@@ -5,30 +5,31 @@ Se requiere de un algoritmo que lea los 250.000 votos de los 3 candidatos a inte
 ### Pseudocódigo
 
 - **inicio**
-    - ***definir función*** Aleatorio(inicio, fin)
-        - ***retornar*** número aleatorio en el rango [inicio, fin]
-    - ***definir variables*** votos_candidato1, votos_candidato2, votos_candidato3 <-- 0
-    - ***para cada*** i en el rango desde 1 hasta 250000:
-        - ***definir variable*** voto <-- llamada a la función Aleatorio(1, 3)
-        - ***si*** voto es igual a 1:
-            - ***incrementar*** votos_candidato1
-        - ***sino si*** voto es igual a 2:
-            - ***incrementar*** votos_candidato2
+    - ***inicializar*** total_votos_candidato1, total_votos_candidato2, total_votos_candidato3 <-- 0
+    - ***definir*** total_votos <-- 250000
+    
+    - ***repetir*** para cada voto en el rango desde 1 hasta total_votos:
+        - ***llamar*** Aleatorio(1, 3) y guardar el resultado en numero_candidato
+        
+        - ***si*** numero_candidato es igual a 1:
+            - ***incrementar*** total_votos_candidato1 en 1
+        - ***sino si*** numero_candidato es igual a 2:
+            - ***incrementar*** total_votos_candidato2 en 1
         - ***sino***:
-            - ***incrementar*** votos_candidato3
-    - ***calcular*** porcentaje_candidato1 <-- (votos_candidato1 / 250000) * 100
-    - ***calcular*** porcentaje_candidato2 <-- (votos_candidato2 / 250000) * 100
-    - ***calcular*** porcentaje_candidato3 <-- (votos_candidato3 / 250000) * 100
-    - ***si*** votos_candidato1 > votos_candidato2 y votos_candidato1 > votos_candidato3:
-        - ***escribir*** "El candidato ganador es el candidato 1"
-    - ***sino si*** votos_candidato2 > votos_candidato1 y votos_candidato2 > votos_candidato3:
-        - ***escribir*** "El candidato ganador es el candidato 2"
+            - ***incrementar*** total_votos_candidato3 en 1
+    
+    - ***calcular*** porcentaje_candidato1 <-- (total_votos_candidato1 / total_votos) * 100
+    - ***calcular*** porcentaje_candidato2 <-- (total_votos_candidato2 / total_votos) * 100
+    - ***calcular*** porcentaje_candidato3 <-- (total_votos_candidato3 / total_votos) * 100
+    
+    - ***si*** total_votos_candidato1 > total_votos_candidato2 y total_votos_candidato1 > total_votos_candidato3:
+        - ***escribir*** "El candidato 1 es el ganador con", porcentaje_candidato1, "% de los votos."
+    - ***sino si*** total_votos_candidato2 > total_votos_candidato1 y total_votos_candidato2 > total_votos_candidato3:
+        - ***escribir*** "El candidato 2 es el ganador con", porcentaje_candidato2, "% de los votos."
     - ***sino***:
-        - ***escribir*** "El candidato ganador es el candidato 3"
-    - ***escribir*** "Porcentaje de votos del candidato 1:", porcentaje_candidato1, "%"
-    - ***escribir*** "Porcentaje de votos del candidato 2:", porcentaje_candidato2, "%"
-    - ***escribir*** "Porcentaje de votos del candidato 3:", porcentaje_candidato3, "%"
+        - ***escribir*** "El candidato 3 es el ganador con", porcentaje_candidato3, "% de los votos."
 - **fin**
+
 
 ### Diagrama de Flujo
 
